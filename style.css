@@ -1,5 +1,5 @@
 /* The site's look. Colours are the game's: palette.css is generated from
-   crates/nebula_client/src/palette.rs by scripts/site.ts, so only site-only values live here. */
+   crates/nebula_client_ui/src/palette.rs by scripts/site.ts, so only site-only values live here. */
 
 @font-face { font-family: Exo; src: url(fonts/Exo2-Regular.ttf); font-weight: 400; font-display: swap; }
 @font-face { font-family: Exo; src: url(fonts/Exo2-SemiBold.ttf); font-weight: 600; font-display: swap; }
