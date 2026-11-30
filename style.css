@@ -121,6 +121,14 @@ section.group { padding: 70px 0 10px; scroll-margin-top: 20px; }
 .release .build { color: var(--text-dim); font-size: 13px; margin-bottom: 12px; font-variant-numeric: tabular-nums; }
 .release ul { margin: 0; padding-left: 20px; color: var(--lede); line-height: 1.6; font-size: 15.5px; }
 .release li { margin-bottom: 8px; }
+.release h3 a:hover, .page-release .page-head h2 a:hover { color: var(--you); }
+.release a.more { display: inline-block; margin-top: 2px; color: var(--you); font-weight: 600; font-size: 14px; }
+.release a.more:hover, .release-nav a:hover { text-decoration: underline; }
+.release-nav { display: flex; justify-content: space-between; gap: 16px; margin-top: 40px; padding-top: 20px;
+               border-top: 1px solid var(--panel-edge); font-weight: 600; font-size: 15px; }
+.release-nav a { color: var(--you); }
+.release-nav .older, .release-nav .newer { flex: 1; }
+.release-nav .newer { text-align: right; }
 .notes .release { margin-bottom: 8px; }
 .notes .release h3 { font-size: 18px; }
 .notes .release ul { font-size: 15px; }

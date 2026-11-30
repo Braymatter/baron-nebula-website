@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<base href="../../">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>0.1.2 patch notes · Baron Nebula</title>
+<meta name="description" content="What changed in Baron Nebula 0.1.2, released 2 Nov 2026.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Baron Nebula">
+<meta property="og:title" content="0.1.2 patch notes · Baron Nebula">
+<meta property="og:description" content="What changed in Baron Nebula 0.1.2, released 2 Nov 2026.">
+<meta property="og:image" content="https://baron-nebula.com/media/marketing_midgame.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="palette.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-release">
+<nav class="top"><div class="wrap">
+    <a class="mark" href="index.html">BARON NEBULA</a>
+    <div class="links">
+        <a href="features.html">Features</a>
+        <a href="press.html#screenshots">Screenshots</a>
+        <a href="patch-notes.html">Patch notes</a>
+        <a href="press.html">Press kit</a>
+    </div>
+    <a class="btn small primary" href="https://braymatter.itch.io/baron-nebula">Play free</a>
+</div></nav>
+
+<header class="page-head"><div class="wrap">
+    <h2><a href="patch-notes.html">Patch notes</a></h2>
+    <h1>Baron Nebula 0.1.2</h1>
+    <p class="lede">Released 2 Nov 2026 on itch.io and Steam · build 0.1.2+0e167873</p>
+</div></header>
+
+<section class="tight"><div class="wrap narrow">
+    <article class="release"><ul><li>A steady stream of attacks on one star keeps alerting you (the feed still folds repeats within a few seconds), and the map editor now says 'Nothing reaches &lt;star&gt; from a home' since wormholes and Leviathans count too.</li><li>The title screen now plays a dimmed match between computer players behind the menu once the intro settles (Settings &gt; Interface &gt; Title backdrop to turn it off), and clicking the version in its corner shows What's new.</li><li>Polish: Leviathans now look solid and sit above their lanes, with their name clear of the clock ring; the feed folds repeated alerts into one line (x2) and no longer shows a stale Leviathan countdown; travel times read ≈8 s; range rings are smooth; the pre-match card names the map and who you face; and Restart, Concede and Main menu in the pause menu now ask for a second click (Confirm) instead of opening a dialog.</li><li>New sounds for Leviathans arriving, docking and leaving, your own Farcaster charging and firing, and your boosts starting; your Farcaster firing and capturing a Leviathan shake the camera; starting a boost flashes the upgrades it powers up; and the end screen's graphs draw themselves in while its numbers count up.</li><li>The title screen now shows the game's version and where the build came from (Steam, itch or a local build).</li><li>Skirmish: the pause menu now has a Concede button, so you can give up a lost match and watch the rest or go to the end screen.</li><li>Farcasters now glow like the stars around them, with a soft corona in their owner's colour, instead of looking like the one solid object on the board.</li><li>Map editor: a Leviathan's berths now count as connections, so a map whose stars are joined only through a Leviathan is no longer flagged as unreachable.</li><li>Overtime no longer triples your Shipyards' upkeep: it's a straight x3 build speed for 45 s.</li><li>Leviathans: a docked Leviathan now wears a clock ring that drains until it leaves and turns orange, along with its retracting lanes, once its lanes close; map makers can set how long it stays at each berth.</li><li>Map wormhole ends now glow in the colour of whoever holds their star, and a depleted wormhole visibly recharges, taking its colour back and starting to spin, in the 20 seconds before it reopens.</li><li>CPU players aim Fortress batteries and Sensor dishes smarter: one arc now covers two lanes where it can, and lanes passing near the star count too.</li><li>Generated maps can now have Farcasters (a new Farcasters setting in Skirmish and lobbies, none by default), and the map editor can turn any star into a Farcaster, showing how far it reaches.</li><li>In a lobby, a Steam player's seat now shows the Steam logo in their team's colour in place of the coloured ring.</li><li>The star panel is a row shorter: the structures' HP now sits on the same line as the star's ships.</li><li>New star type: Farcasters, turning ring megastructures in place of a star that warp every ship at them, allies' too, to a star up to 50 units away for credits (paid for every ship there when it fires) after a 5-second charge everyone can see, the ring swinging to face its target and its core lighting up; Migration has two. Leviathans no longer warp.</li><li>A Leviathan's lanes now visibly reel in toward it over the 15 seconds before it leaves, staying long enough to reach any fleet still on them.</li><li>Fortress Boost, Market Boost and Deep Survey are now abilities you trigger: each costs the same every use, runs for a while (30 s, 60 s, 45 s) and then cools down, and is ready as soon as you draft it. Market Boost is stronger while it runs (x2), and rivals see your Fortress Boost and Deep Survey runs (a surveyed Sensor cone is drawn at its true width for everyone). Shipyard Boost is retired.</li><li>New official map: Migration, a 1v1 built around three Leviathans (one docked in the middle from the start, a shuttle across the north arriving at 1:00, and a southern loop arriving at 2:30).</li><li>A star with a standing Fortress now shows its shield bubble at all times, so a fortified star reads from across the map; when the rules give defenders more than x1.5, every star shows a faint one.</li><li>Star fights now have weapon sounds: a whine for Needle darts, a thump for torpedo blasts, a crackle for flak and a splash when a shot hits a defender's shield, kept sparse so big fights don't turn into noise.</li><li>Fights now show who is winning: Needles fire paired homing darts, Torpedo wings slow torpedoes that land with a blast, and Bastions flak that bursts in a cloud; a ship hitting the type it counters lands a bigger, brighter hit, and a star's defenders fight inside a see-through bubble in their colour that glows stronger while its Fortress stands.</li><li>Fixed ship formations sometimes not appearing at a star when the screen was updating other things in the same moment.</li><li>New map feature, Leviathans: giant ships that act as moving stars, docking along a route and linking to the stars near each stop. Generated maps can have up to 3 (a new Leviathans setting in skirmish and lobbies, shown on the map preview), and Crossroads gets one (36 ships) that arrives at 4:00; on generated maps they arrive at 2:00. Bots go after them, and a Leviathans alert switch covers their feed lines. The map editor's new Berth tool places Leviathans on custom maps: add berths, link them to stars and set when it arrives.</li><li>Mercenaries now turn on you 5 seconds after you fall behind on their wage (was 30).</li><li>Settings is now split into tabs (Graphics, Interface, Alerts, Audio, Controls), with key rebinding in its own Controls tab; Left / Right switch tabs, and Settings reopens on the tab you last used.</li><li>Hover a player's name in the top-left list to see their modifiers as chips (only what you can see of a rival's); the top bar no longer lists yours.</li><li>The chat keys (Team chat, All chat) now show in the bottom-right corner of online matches.</li><li>Long messages in the lobby chat now wrap instead of running off the panel, and so does one very long word in any chat.</li></ul></article>
+    <nav class="release-nav"><a class="older" href="patch-notes/0.1.0-5693b20c/">← 0.1.0 of 30 Oct 2026</a><a class="index" href="patch-notes.html">All patch notes</a><a class="newer" href="patch-notes/0.1.3/">0.1.3 →</a></nav>
+</div></section>
+
+
+<footer><div class="wrap">
+    <div>© 2026 Braymatter</div>
+    <div class="right">
+        <a href="press.html">Press kit</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+        <a href="https://discord.gg/vuvZMD9mRx">Discord</a>
+        <a href="https://braymatter.itch.io/baron-nebula">itch.io</a>
+    </div>
+</div></footer>
+</body>
+</html>
