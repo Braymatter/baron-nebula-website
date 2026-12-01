@@ -79,8 +79,10 @@
     --aim-brake: rgb(255, 255, 77);
     --aim-sensor: rgb(128, 255, 255);
     --aim-out-of-range: rgb(204, 102, 102);
+    --salvage-reach: rgb(255, 255, 255);
     --lanebreak: rgb(255, 255, 255);
     --infiltration: rgb(255, 204, 255);
+    --sabotage: rgb(255, 140, 51);
     --aim-target: rgb(255, 255, 255);
     --beam-charging: rgb(255, 77, 77);
     --player-1: rgb(23, 189, 242);
