@@ -62,6 +62,10 @@
     --search-core: rgb(217, 245, 255);
     --search-orbit: rgba(140, 173, 255, 0.16);
     --alien-glyph: rgb(115, 242, 204);
+    --card-tint-grant: rgb(115, 230, 140);
+    --card-tint-twist: rgb(255, 158, 71);
+    --card-tint-house: rgb(214, 219, 230);
+    --card-tint-condition: rgb(158, 133, 255);
     --release-heading: rgb(128, 199, 255);
     --ping-request: rgb(89, 209, 255);
     --core-fogged: rgb(77, 77, 89);
