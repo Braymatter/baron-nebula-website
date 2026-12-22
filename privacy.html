@@ -30,12 +30,18 @@
 <header class="page-head"><div class="wrap">
     <h2>Privacy</h2>
     <h1>What we keep, and why</h1>
-    <p class="lede">The short version: no ads, no third-party analytics, no tracking. The game talks to our own server only to play online, to send crash reports and to send anonymous tutorial statistics, and you can turn both of those off.</p>
+    <p class="lede">The short version: no ads, no third-party analytics, no tracking. The game talks to our own server only for online play, profiles and rankings, to sign you in when the Steam version starts, and to send crash reports, bug reports you write, tutorial statistics and, while we're collecting them, records of your matches against bots. You can turn off everything it sends by itself except the Steam sign-in.</p>
 </div></header>
 
 <section class="tight"><div class="wrap narrow prose">
     <h3>Playing offline</h3>
-    <p>Skirmishes against bots send nothing anywhere, apart from crash reports (below). The tutorial also sends anonymous statistics about how it went (below).</p>
+    <p>You don't need a connection to play offline. When you have one, the game still sends a few things, each explained below:</p>
+    <ul>
+        <li>the Steam version signs you in to our server with your Steam ID and Steam name when it starts, even if you never play online;</li>
+        <li>the tutorial sends statistics about how it went;</li>
+        <li>while we're collecting match data, a match against bots sends a record of itself when it ends;</li>
+        <li>after a crash, the game sends a crash report.</li>
+    </ul>
 
     <h3>Playing online</h3>
     <p>When you play online, our game server stores:</p>
@@ -57,7 +63,14 @@
 
     <h3>Steam</h3>
     <p>The Steam version proves who you are to our server with a ticket from Steam, which our server checks with Steam.
-    We receive your Steam ID and Steam name; nothing else from your Steam account.</p>
+    We receive your Steam ID and Steam name.</p>
+    <p>Two features also use your Steam friends list, and only when you use them.
+    If you host a Friends Only game, the game sends our server your friends' Steam IDs so it can let them in; they are deleted when that game closes or stops being Friends Only.
+    If you open the Friends view of the leaderboard, it sends them to look up your friends' rankings, and our server doesn't keep them.
+    We receive nothing else from your Steam account.</p>
+    <p>It does this when you start the game, whether or not you go on to play online, until it has worked once on that computer, and again each time you go online.
+    Our server keeps your Steam ID and name until you ask us to delete them (below).
+    The demo doesn't sign you in.</p>
 
     <h3>Crash reports and bug reports</h3>
     <p>If the game crashes, it sends a report the next time you start it.
@@ -70,10 +83,23 @@
     <h3>Tutorial statistics</h3>
     <p>When you play the tutorial, the game notes how long you spent on each step (and how long the game was paused), when you went back a card, when it showed you a hint, and how the run ended: finished, left, quit or crashed.
     With it go the game's build, your operating system and processor type, the game's language, whether it's the demo, and whether you had finished the tutorial before.
-    It holds no name and no text you typed, only the anonymous identity the game already uses, and we use it to see which steps are hard or confusing.</p>
+    It holds no name and no text you typed, only the identity the game already uses, which is anonymous unless you have signed in with Steam, and we use it to see which steps are hard or confusing.</p>
     <p>Tutorial statistics are on by default.
     Turn them off in <b>Settings › Interface › Tutorial statistics</b>; that also deletes any not yet sent.
     The demo sends these too, and nothing else: no crash reports, and it has no online play.</p>
+
+    <h3>Match data</h3>
+    <p>Some of the time we collect records of matches played on your own computer against bots: skirmishes, campaign missions and Crusade islands.
+    The game asks our server whether we're collecting them when it starts and when one of these matches begins.
+    While we are, it sends a record when the match ends, or when you leave it after more than a minute.</p>
+    <p>A record holds the map (including one you made yourself), the match's settings, every order given, the result and how long it took, the names in the match, and the game's build.
+    The names can include team names you typed and, if you set the match up on the Multiplayer screen, your player name.
+    If you answer "Was that fun?", your answer and anything you write under it go with it.
+    It is kept with the identity the game already uses, and we use it to replay matches, balance the game and find out what's fun.
+    These records have no set end date: we keep them until we delete them, or until you ask us to (below).</p>
+    <p>Match data is on by default.
+    Turn it off in <b>Settings › Interface › Match data</b>, and matches against bots stay on your computer.
+    After an online match the game asks "Was that fun?" whatever that setting says; it sends your answer only if you give one, and we delete it with the match's record after 30 days.</p>
 
     <h3>Where it's kept</h3>
     <p>The game server runs on SpacetimeDB Maincloud, hosted by Clockwork Labs, which sees the IP address you connect from.
@@ -81,11 +107,11 @@
     The site sets no cookies and runs no analytics.</p>
 
     <h3>Deleting your data</h3>
-    <p>Write to <a href="mailto:baron.nebula@gmail.com">baron.nebula@gmail.com</a> with your player name (or Steam ID), and roughly when you last played online, and we'll delete your identity and account, your results and rating, your tutorial statistics, the chat you sent that is still kept, and reports about you.
+    <p>Write to <a href="mailto:baron.nebula@gmail.com">baron.nebula@gmail.com</a> with your player name (or Steam ID), and roughly when you last played online, and we'll delete your identity and account, your results and rating, your tutorial statistics, your match data, the chat you sent that is still kept, and reports about you.
     Past matches you played keep your seat as "Deleted player" so the other players' results still add up, and a kept match record loses its replay.
     A ban stays, since it holds only a number and the reason, not your name.</p>
 
-    <p class="updated">Last updated 27 November 2026.</p>
+    <p class="updated">Last updated 21 December 2026.</p>
 </div></section>
 
 
@@ -95,7 +121,13 @@
         <a href="press.html">Press and creator kit</a>
         <a href="privacy.html">Privacy</a>
         <a href="support.html">Support</a>
-        <a href="https://discord.gg/vuvZMD9mRx">Discord</a>
+        <div class="social">
+            <a href="https://discord.gg/vuvZMD9mRx" aria-label="Discord" title="Discord"><span class="discord" aria-hidden="true"></span></a>
+            <a href="https://www.youtube.com/@BaronNebula" aria-label="YouTube" title="YouTube"><span class="youtube" aria-hidden="true"></span></a>
+            <a href="https://x.com/baronnebz" aria-label="X" title="X"><span class="x" aria-hidden="true"></span></a>
+            <a href="https://www.instagram.com/baronnebz/" aria-label="Instagram" title="Instagram"><span class="instagram" aria-hidden="true"></span></a>
+            <a href="https://www.tiktok.com/@baronnebz" aria-label="TikTok" title="TikTok"><span class="tiktok" aria-hidden="true"></span></a>
+        </div>
     </div>
 </div></footer>
 </body>
