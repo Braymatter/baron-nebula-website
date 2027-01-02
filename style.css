@@ -202,6 +202,7 @@ code { font-size: .92em; background: var(--button); border: 1px solid var(--pane
 
 .cta-band { text-align: center; padding: 90px 0 100px; background: radial-gradient(60% 120% at 50% 100%, rgba(40, 90, 200, .25), transparent); }
 .cta-band .h { margin-bottom: 14px; }
+.cta-band .ctas { justify-content: center; }
 .cta-band p { color: var(--text-dim); margin: 0 0 28px; font-size: 17px; }
 
 footer { border-top: 1px solid var(--panel-edge); padding: 28px 0 40px; color: var(--text-dim); font-size: 14px; }
